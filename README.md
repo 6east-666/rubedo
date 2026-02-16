@@ -1,5 +1,3 @@
-<![CDATA[<div align="center">
-
 # 🜁 Rubedo
 
 **Forensic Linux Malware Scanner**
@@ -226,4 +224,3 @@ Rubedo was purpose-built to detect [VoidLink](https://thehackernews.com/2026/02/
 *🜁 — "It doesn't hack. It remembers."*
 
 *🜁 Rubedo — because the base metal must be tested before it becomes gold.*
-]]>
