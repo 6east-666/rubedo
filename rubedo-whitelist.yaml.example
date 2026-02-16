@@ -1,0 +1,15 @@
+# Rubedo Whitelist — suppress known-good findings
+# Copy to rubedo-whitelist.yaml and customize for your environment
+
+# Services you run intentionally
+known_ports:
+  - 8080  # Your web server
+  - 3000  # Your dev service
+
+# Your DNS servers (ISP/VPS provider)
+known_dns:
+  - 10.0.0.1  # Your network gateway
+
+# SUID binary paths that are expected
+known_suid_paths:
+  - /run/wrappers/  # NixOS security wrappers

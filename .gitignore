@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+rubedo-report-*.json
+rubedo-c2map-*.json
+rubedo-yara-*.json
+rubedo-whitelist.yaml
